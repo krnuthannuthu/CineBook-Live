@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="bg_dark-horizon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a0d0d"/>
+      <stop offset="55%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="vign_dark-horizon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="25%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg_dark-horizon)"/>
+  <g opacity="0.9"><line x1="340" y1="330" x2="390" y2="330" stroke="#e3503c" stroke-width="4"/><line x1="335" y1="350" x2="378" y2="375" stroke="#e3503c" stroke-width="4"/><line x1="320" y1="365" x2="345" y2="408" stroke="#e3503c" stroke-width="4"/><line x1="300" y1="370" x2="300" y2="420" stroke="#e3503c" stroke-width="4"/><line x1="280" y1="365" x2="255" y2="408" stroke="#e3503c" stroke-width="4"/><line x1="265" y1="350" x2="222" y2="375" stroke="#e3503c" stroke-width="4"/><line x1="260" y1="330" x2="210" y2="330" stroke="#e3503c" stroke-width="4"/><line x1="265" y1="310" x2="222" y2="285" stroke="#e3503c" stroke-width="4"/><line x1="280" y1="295" x2="255" y2="252" stroke="#e3503c" stroke-width="4"/><line x1="300" y1="290" x2="300" y2="240" stroke="#e3503c" stroke-width="4"/><line x1="320" y1="295" x2="345" y2="252" stroke="#e3503c" stroke-width="4"/><line x1="335" y1="310" x2="378" y2="285" stroke="#e3503c" stroke-width="4"/><circle cx="300" cy="330" r="38" fill="#e3503c" opacity="0.85"/></g>
+  <rect width="600" height="900" fill="url(#vign_dark-horizon)"/>
+  <rect x="0" y="0" width="600" height="900" fill="none" stroke="#D4AF37" stroke-width="6"/>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="2">DARK</text>
+  <text x="300" y="755" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#D4AF37" letter-spacing="2">HORIZON</text>
+  <line x1="220" y1="790" x2="380" y2="790" stroke="#D4AF37" stroke-width="2"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#C9C2A8" letter-spacing="3">A CINEBOOK DEMO FEATURE &#8226; FICTIONAL</text>
+</svg>

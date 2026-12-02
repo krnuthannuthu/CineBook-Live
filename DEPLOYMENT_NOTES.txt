@@ -1,0 +1,22 @@
+CINEBOOK DEPLOYMENT NOTES
+
+This copy removes the hardcoded MySQL password from application.properties.
+Set these variables on the Railway backend service:
+MYSQLHOST, MYSQLPORT, MYSQLUSER, MYSQLPASSWORD
+APP_CORS_ALLOWED_ORIGINS=https://YOUR-VERCEL-DOMAIN.vercel.app
+PORT is normally supplied by Railway.
+
+The backend connects to a database named theatre_booking_db.
+Import database/theatre_booking_db.sql into your Railway MySQL server.
+IMPORTANT: the SQL script drops and recreates TheatreBookings. Run it only
+when you are ready to initialize an empty database, not against data to keep.
+
+On Vercel:
+Root Directory: frontend
+Framework Preset: Vite
+Build Command: npm run build
+Output Directory: dist
+Environment Variable:
+VITE_API_BASE_URL=https://YOUR-RAILWAY-BACKEND-DOMAIN.up.railway.app/api
+
+After setting environment variables, redeploy the relevant service.

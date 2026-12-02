@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="bg_shadow-protocol" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101b33"/>
+      <stop offset="55%" stop-color="#05080f"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="vign_shadow-protocol" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="25%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg_shadow-protocol)"/>
+  <g opacity="0.9"><line x1="220" y1="280" x2="380" y2="280" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="250" y1="250" x2="250" y2="410" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="220" y1="305" x2="380" y2="305" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="275" y1="250" x2="275" y2="410" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="220" y1="330" x2="380" y2="330" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="300" y1="250" x2="300" y2="410" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="220" y1="355" x2="380" y2="355" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="325" y1="250" x2="325" y2="410" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="220" y1="380" x2="380" y2="380" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><line x1="350" y1="250" x2="350" y2="410" stroke="#4fa3ff" stroke-width="2" opacity="0.6"/><circle cx="300" cy="330" r="10" fill="#4fa3ff"/></g>
+  <rect width="600" height="900" fill="url(#vign_shadow-protocol)"/>
+  <rect x="0" y="0" width="600" height="900" fill="none" stroke="#D4AF37" stroke-width="6"/>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="2">SHADOW</text>
+  <text x="300" y="755" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#D4AF37" letter-spacing="2">PROTOCOL</text>
+  <line x1="220" y1="790" x2="380" y2="790" stroke="#D4AF37" stroke-width="2"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#C9C2A8" letter-spacing="3">A CINEBOOK DEMO FEATURE &#8226; FICTIONAL</text>
+</svg>

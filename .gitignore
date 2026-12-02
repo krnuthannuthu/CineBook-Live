@@ -1,0 +1,15 @@
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Java / Maven / Eclipse
+backend/target/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Secrets
+.env
+*.env.local

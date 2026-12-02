@@ -1,0 +1,10 @@
+.admin-page { padding-bottom: 60px; }
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+.admin-table-panel { padding: 24px; }
+.admin-table-header { margin-bottom: 18px; flex-wrap: wrap; gap: 14px; }
+.admin-search { padding: 8px 16px; max-width: 320px; }

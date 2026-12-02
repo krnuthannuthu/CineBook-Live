@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4E5A1"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9C7A1E"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10,20)">
+    <circle cx="50" cy="50" r="46" fill="none" stroke="url(#goldGrad)" stroke-width="7"/>
+    <circle cx="50" cy="50" r="14" fill="none" stroke="url(#goldGrad)" stroke-width="5"/>
+    <circle cx="50" cy="12" r="8" fill="url(#goldGrad)"/>
+    <circle cx="50" cy="88" r="8" fill="url(#goldGrad)"/>
+    <circle cx="12" cy="50" r="8" fill="url(#goldGrad)"/>
+    <circle cx="88" cy="50" r="8" fill="url(#goldGrad)"/>
+    <circle cx="24" cy="24" r="7" fill="url(#goldGrad)"/>
+    <circle cx="76" cy="24" r="7" fill="url(#goldGrad)"/>
+    <circle cx="24" cy="76" r="7" fill="url(#goldGrad)"/>
+    <circle cx="76" cy="76" r="7" fill="url(#goldGrad)"/>
+    <rect x="94" y="46" width="22" height="8" fill="url(#goldGrad)"/>
+  </g>
+  <text x="140" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#FFFFFF">Cine<tspan fill="url(#goldGrad)">Book</tspan></text>
+  <text x="142" y="108" font-family="Georgia, serif" font-size="16" letter-spacing="4" fill="url(#goldGrad)">BOOK &#8226; ENJOY &#8226; REPEAT</text>
+</svg>

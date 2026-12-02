@@ -1,0 +1,41 @@
+.booking-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--cb-border);
+  border-radius: var(--cb-radius);
+}
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+.booking-table thead {
+  background: var(--cb-black-soft);
+}
+.booking-table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 0.78rem;
+  letter-spacing: 0.5px;
+  color: var(--cb-gold-dark);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--cb-border);
+}
+.booking-table td {
+  padding: 13px 16px;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(169, 108, 19, 0.14);
+}
+.booking-table tbody tr:hover {
+  background: var(--cb-black-card-hover);
+}
+.booking-table-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.booking-table-empty {
+  padding: 40px;
+  text-align: center;
+  border: 1px dashed var(--cb-border);
+  border-radius: var(--cb-radius);
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="bg_the-final-mission" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c2d1a"/>
+      <stop offset="55%" stop-color="#030a06"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="vign_the-final-mission" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="25%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg_the-final-mission)"/>
+  <g opacity="0.9"><path d="M300,240 Q330,310 322,370 L278,370 Q270,310 300,240 Z" fill="none" stroke="#39c17a" stroke-width="5"/><path d="M278,360 L250,400 L285,385 Z" fill="#39c17a"/><path d="M322,360 L350,400 L315,385 Z" fill="#39c17a"/><circle cx="300" cy="310" r="10" fill="#39c17a"/></g>
+  <rect width="600" height="900" fill="url(#vign_the-final-mission)"/>
+  <rect x="0" y="0" width="600" height="900" fill="none" stroke="#D4AF37" stroke-width="6"/>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="2">THE FINAL</text>
+  <text x="300" y="755" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#D4AF37" letter-spacing="2">MISSION</text>
+  <line x1="220" y1="790" x2="380" y2="790" stroke="#D4AF37" stroke-width="2"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#C9C2A8" letter-spacing="3">A CINEBOOK DEMO FEATURE &#8226; FICTIONAL</text>
+</svg>
