@@ -1,0 +1,33 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 27, 25, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1500;
+  padding: 20px;
+}
+.modal-panel {
+  width: 100%;
+  max-width: 440px;
+  padding: 28px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.booking-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+.booking-detail-list > div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed var(--cb-border);
+  padding-bottom: 8px;
+  font-size: 0.9rem;
+}
+.booking-detail-list dt { color: var(--cb-text-muted); margin: 0; }
+.booking-detail-list dd { margin: 0; font-weight: 600; }

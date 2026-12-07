@@ -1,0 +1,34 @@
+.reports-page { padding-bottom: 60px; }
+.reports-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.reports-tab {
+  background: var(--cb-black-card);
+  border: 1px solid var(--cb-border);
+  color: var(--cb-text-muted);
+  padding: 10px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.reports-tab.active {
+  background: var(--cb-teal);
+  color: var(--cb-black-card);
+  border-color: var(--cb-teal);
+}
+.reports-filter {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  padding: 24px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.reports-summary { margin-bottom: 24px; }
+.reports-stat { padding: 20px; text-align: center; }
+.reports-chart { padding: 24px; margin-bottom: 24px; }
+.reports-table-panel { padding: 24px; }

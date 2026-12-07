@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="bg_beyond-the-stars" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141048"/>
+      <stop offset="55%" stop-color="#050514"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="vign_beyond-the-stars" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="25%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg_beyond-the-stars)"/>
+  <g opacity="0.9"><circle cx="264" cy="249" r="2" fill="#b98bff" opacity="0.49"/><circle cx="367" cy="400" r="2" fill="#b98bff" opacity="0.85"/><circle cx="402" cy="396" r="2.5" fill="#b98bff" opacity="0.93"/><circle cx="313" cy="379" r="2.5" fill="#b98bff" opacity="0.96"/><circle cx="258" cy="347" r="2.5" fill="#b98bff" opacity="0.87"/><circle cx="312" cy="254" r="2.5" fill="#b98bff" opacity="0.89"/><circle cx="305" cy="395" r="3.5" fill="#b98bff" opacity="0.71"/><circle cx="387" cy="402" r="2.5" fill="#b98bff" opacity="0.54"/><circle cx="181" cy="288" r="2" fill="#b98bff" opacity="0.43"/><circle cx="184" cy="275" r="2.5" fill="#b98bff" opacity="0.50"/><circle cx="396" cy="448" r="2.5" fill="#b98bff" opacity="0.77"/><circle cx="227" cy="398" r="1.5" fill="#b98bff" opacity="0.78"/><circle cx="298" cy="242" r="3.5" fill="#b98bff" opacity="0.93"/><circle cx="410" cy="270" r="2" fill="#b98bff" opacity="0.71"/><circle cx="275" cy="414" r="2.5" fill="#b98bff" opacity="0.87"/><circle cx="263" cy="335" r="2.5" fill="#b98bff" opacity="0.51"/><circle cx="290" cy="276" r="1.5" fill="#b98bff" opacity="0.77"/><circle cx="347" cy="252" r="1.5" fill="#b98bff" opacity="0.65"/><circle cx="417" cy="388" r="2.5" fill="#b98bff" opacity="0.71"/><circle cx="228" cy="420" r="2" fill="#b98bff" opacity="0.97"/><circle cx="348" cy="371" r="3.5" fill="#b98bff" opacity="0.77"/><circle cx="359" cy="416" r="2" fill="#b98bff" opacity="0.62"/><circle cx="384" cy="293" r="1.5" fill="#b98bff" opacity="0.90"/><circle cx="389" cy="408" r="1.5" fill="#b98bff" opacity="0.50"/><circle cx="327" cy="256" r="3.5" fill="#b98bff" opacity="0.73"/></g>
+  <rect width="600" height="900" fill="url(#vign_beyond-the-stars)"/>
+  <rect x="0" y="0" width="600" height="900" fill="none" stroke="#D4AF37" stroke-width="6"/>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="2">BEYOND THE</text>
+  <text x="300" y="755" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#D4AF37" letter-spacing="2">STARS</text>
+  <line x1="220" y1="790" x2="380" y2="790" stroke="#D4AF37" stroke-width="2"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#C9C2A8" letter-spacing="3">A CINEBOOK DEMO FEATURE &#8226; FICTIONAL</text>
+</svg>

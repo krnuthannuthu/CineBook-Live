@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500">
+  <defs>
+    <radialGradient id="bgGrad" cx="70%" cy="20%" r="90%">
+      <stop offset="0%" stop-color="#2a1d05"/>
+      <stop offset="45%" stop-color="#140d02"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </radialGradient>
+    <linearGradient id="rayGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4E5A1"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="60%" stop-color="#0A0A0A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="spotGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4E5A1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F4E5A1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="500" fill="url(#bgGrad)"/>
+  <line x1="1600" y1="150" x2="3000" y2="150" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="2898" y2="674" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="2607" y2="1123" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="2169" y2="1429" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="1649" y2="1549" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="1121" y2="1466" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="663" y2="1190" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="342" y2="764" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="203" y2="248" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="269" y2="-283" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="528" y2="-750" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="943" y2="-1086" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="1454" y2="-1242" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/><line x1="1600" y1="150" x2="1986" y2="-1196" stroke="url(#rayGrad)" stroke-width="3" opacity="0.18"/>
+  <circle cx="1250" cy="160" r="260" fill="url(#spotGrad)"/>
+  <circle cx="1250" cy="160" r="120" fill="none" stroke="#D4AF37" stroke-width="2" opacity="0.5"/>
+  <!-- silhouette figure -->
+  <g transform="translate(1150,120)">
+    <path d="M60,0 C95,0 115,30 110,70 C150,90 160,160 150,260 L0,260 C-10,160 10,90 40,70 C25,30 25,0 60,0 Z" fill="#000000" opacity="0.88"/>
+    <path d="M30,30 Q10,120 20,260 L-10,260 Q-25,130 10,20 Z" fill="#000000" opacity="0.8"/>
+  </g>
+  <!-- cinema seat silhouettes at bottom -->
+  <g transform="translate(0,0)"><path d="M40,500 L40,446 Q45,432 57,440 Q68,432 74,446 L74,500 Z" fill="#000000" opacity="0.55"/><path d="M74,500 L74,457 Q79,443 91,451 Q102,443 108,457 L108,500 Z" fill="#000000" opacity="0.55"/><path d="M108,500 L108,425 Q113,411 125,419 Q136,411 142,425 L142,500 Z" fill="#000000" opacity="0.55"/><path d="M142,500 L142,429 Q147,415 159,423 Q170,415 176,429 L176,500 Z" fill="#000000" opacity="0.55"/><path d="M176,500 L176,432 Q181,418 193,426 Q204,418 210,432 L210,500 Z" fill="#000000" opacity="0.55"/><path d="M210,500 L210,443 Q215,429 227,437 Q238,429 244,443 L244,500 Z" fill="#000000" opacity="0.55"/><path d="M244,500 L244,447 Q249,433 261,441 Q272,433 278,447 L278,500 Z" fill="#000000" opacity="0.55"/></g>
+  <rect width="1600" height="500" fill="url(#fadeBottom)"/>
+
+</svg>
