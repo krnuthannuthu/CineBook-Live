@@ -82,3 +82,24 @@ README would rather say that plainly than claim a test that didn't happen.
 
 ## Railway-only deployment
 For a single-platform deployment, see `RAILWAY_DEPLOYMENT.md`. The root `Dockerfile` builds the React frontend and packages it into Spring Boot, so one Railway web service serves both the website and API. Keep MySQL as a separate Railway database service in the same Railway project.
+
+## Project Screenshots
+
+### Home Page
+![Home-page](home-page1.png)
+
+### Home Page
+![Home-page](home-page2.png)
+
+### Home Page
+![Home-page](home-page3.png)
+
+### booking-page
+![booking-page](booking-page1.png)
+
+
+### booking-page
+![booking-page](booking-page2.png)
+
+### admin-page
+![admin-page](admin-page.png)
